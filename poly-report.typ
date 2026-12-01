@@ -160,7 +160,15 @@
 })
 
 #let code-listing(source, caption, lang: none) = figure(
-  align(left, listing-body(source, lang)),
+  block(
+    width: 100%,
+    breakable: true,
+    inset: (x: 10pt, y: 8pt),
+    outset: (left: 10mm),
+    radius: 9pt,
+    fill: luma(170).transparentize(82%),
+    align(left, listing-body(source, lang)),
+  ),
   caption: caption,
   kind: "listing",
   gap: 14.5pt,

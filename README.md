@@ -36,7 +36,7 @@ make test
 доступны при следующей сборке отчёта.
 
 ```typst
-#import "@local/poly-report:0.1.0": report, image-figure, code-listing
+#import "@local/poly-report:0.1.1": report, image-figure, code-listing
 
 #show: report
 
@@ -74,7 +74,7 @@ make test
 значения в `latex-size`.
 
 ```typst
-#import "@local/poly-report:0.1.0": large, latex-size
+#import "@local/poly-report:0.1.1": large, latex-size
 
 #large[Название отчёта]
 #set text(size: latex-size.small)
@@ -82,9 +82,9 @@ make test
 ```
 
 ```typst
-#import "@local/poly-report:0.1.0": image-figure, image-grid, code-listing
-#import "@local/poly-report:0.1.0": a3-page, full-page-figure
-#import "@local/poly-report:0.1.0": db-schema-table, db-schema-dictionary
+#import "@local/poly-report:0.1.1": image-figure, image-grid, code-listing
+#import "@local/poly-report:0.1.1": a3-page, full-page-figure
+#import "@local/poly-report:0.1.1": db-schema-table, db-schema-dictionary
 
 #image-figure(image("img/result.png", width: 90%), [Результат]) <fig:result>
 
